@@ -1,3 +1,8 @@
-import { log } from "console";
+import {test} from "@playwright/test"
 
-console.log("hello");
+test("Test hello",async({page})=>{
+    
+    console.log("hello");
+
+})
+
